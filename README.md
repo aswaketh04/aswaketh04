@@ -1,40 +1,45 @@
-# Industrial Air Quality Monitor (Python)
+# Student Database Management and Analysis using SQL
 
-## Project overview
-A menu-driven Python application that reads industrial air-quality sensor sample
-values from a CSV file, displays readings, checks demonstration thresholds,
-calculates area-wise averages, and allows a user to add new readings.
+## Overview
+This project demonstrates how SQL can be used to create and manage a relational student database and retrieve useful academic information.
 
-## Features
-- Object-oriented design using `Reading` and `AirQualityMonitor` classes
-- CSV file reading and writing
-- Input validation and exception handling
-- Threshold-based warning messages
-- Area-wise average calculations
-- Menu-driven user interface
+## Technologies
+- MySQL 8.0+
+- SQL
 
-## Requirements
-- Python 3.8 or later
-- No third-party packages required
+## Database design
+The database contains three related tables:
 
-## Run the project
-1. Download or clone this repository.
-2. Open a terminal in the project folder.
-3. Run:
+1. **students** — student details, department and year of study.
+2. **courses** — course names and credit values.
+3. **enrollments** — student-course relationships and marks.
 
-   ```bash
-   python main.py
-   ```
+Primary keys identify records, while foreign keys connect the tables.
 
-## CSV format
-The sample file `air_quality_data.csv` contains:
-`timestamp, area, mq2_smoke, mq9_co, mq135_air_quality`
+## SQL concepts demonstrated
+- CREATE DATABASE and CREATE TABLE
+- Primary keys and foreign keys
+- INSERT and SELECT
+- WHERE and ORDER BY
+- INNER JOIN and LEFT JOIN
+- GROUP BY and aggregate functions (COUNT, AVG, MAX)
+- Subqueries
+- UPDATE
 
-## Important note
-The sensor values and thresholds are sample demonstration values only.
-They are not calibrated measurements, certified exposure limits, or a
-replacement for industrial safety equipment.
+## How to run
+1. Install MySQL 8.0 or a compatible MySQL environment.
+2. Open MySQL Workbench or the MySQL command-line client.
+3. Open `student_database.sql`.
+4. Execute the complete script.
+5. Run the example queries and inspect the results.
 
-## Skills demonstrated
-Python fundamentals, classes and objects, functions, lists, loops,
-conditionals, CSV file handling, validation, and exception handling.
+## Example questions answered
+- Which students belong to the Mechatronics department?
+- What marks did students receive in each course?
+- What is the average mark for each course?
+- Who scored above 85?
+- Which students are not enrolled in any course?
+- Which students scored above the overall average?
+
+## Note
+The records are sample data created for demonstration and learning purposes.
