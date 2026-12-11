@@ -1,0 +1,5 @@
+timestamp,area,mq2_smoke,mq9_co,mq135_air_quality
+2026-12-01 09:00,Mixing Section,180,120,210
+2026-12-01 10:00,Heating Section,340,190,260
+2026-12-01 11:00,Packaging Section,150,230,180
+2026-12-01 12:00,Mixing Section,220,140,240
